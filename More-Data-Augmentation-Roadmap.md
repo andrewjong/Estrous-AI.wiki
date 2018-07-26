@@ -7,10 +7,10 @@
 
 -> So we can visualize our data
 
--> Sanity check our data augmentation techniques. This includes:
+-> To sanity check our data augmentation techniques. This includes:
 - PyTorch transforms
 - GAN generation
 
--> Increase the size of our dataset
+-> and increase the size of our dataset
 
-=> Improve accuracy
+=> Ultimately to improve accuracy, because the best way to improve performance is with data preprocessing.
