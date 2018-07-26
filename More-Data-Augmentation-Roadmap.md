@@ -1,5 +1,9 @@
 -> Create script to scroll through our images
 - Matplotlib
+- Showing
+  - image
+  - image name
+  - label
 
 -> So we can visualize our data
 
